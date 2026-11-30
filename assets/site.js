@@ -1,7 +1,7 @@
 /* kuititon.com: language switch (Finnish in the markup, English in data-en) and app link. */
 (function(){
   // Set this to the app's address when the web app is live, e.g. 'https://app.kuititon.com/'
-  var APP_URL='';
+  var APP_URL='https://app.kuititon.com';
   var KEY='kuititon-lang',root=document.documentElement;
   function stored(){try{return localStorage.getItem(KEY)}catch(e){return null}}
   var lang=stored()||((navigator.language||'fi').toLowerCase().indexOf('fi')===0?'fi':'en');
