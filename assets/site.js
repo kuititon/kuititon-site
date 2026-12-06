@@ -136,18 +136,3 @@
   if(nx)nx.addEventListener('click',function(){go(1)});
   sc.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
 })();
-(function(){
-  var mq=window.matchMedia&&matchMedia('(max-width:760px)');
-  document.addEventListener('click',function(e){
-    var a=e.target.closest&&e.target.closest('a[href="#miten"]');
-    if(!a||!mq||!mq.matches)return;
-    var sec=document.getElementById('miten'),nav=document.getElementById('fnav'),hd=document.querySelector('header');
-    if(!sec||!nav)return;
-    e.preventDefault();
-    var y=window.pageYOffset,eb=sec.querySelector('.eyebrow')||sec,top=eb.getBoundingClientRect().top+y,bottom=nav.getBoundingClientRect().bottom+y;
-    var ideal=top-((hd?hd.offsetHeight:64)+10),needed=bottom-window.innerHeight+110;
-    var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-    window.scrollTo({top:Math.max(ideal,needed,0),behavior:calm?'auto':'smooth'});
-    try{history.replaceState(null,'','#miten')}catch(_){}
-  });
-})();
