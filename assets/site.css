@@ -502,8 +502,8 @@ html:not([lang=en]) .legal .en{display:none}
 .fp-ph{position:absolute;left:50%;top:18px;width:620px;height:1280px;margin-left:-310px;transform:scale(.34);transform-origin:top center;box-sizing:border-box;border-radius:84px;background:#05100a;padding:18px;border:2px solid #20382b;font-family:Inter,system-ui,sans-serif;color:#0e2219;box-shadow:0 40px 80px rgba(14,34,25,.35)}
 .fp-in{box-sizing:border-box;width:100%;height:100%;border-radius:68px;background:#e9efea;overflow:hidden;position:relative;padding:44px 30px 0}
 .fp-fa{position:absolute;left:0;right:0;bottom:0;height:50px;background:linear-gradient(transparent,#fff)}
-.fp-fd{box-sizing:border-box;background:#fff;border-radius:22px;border:1px solid #dbe5dd;padding:20px 24px;margin-bottom:12px}
-.fp-lb{font-size:19px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5d7568;margin-bottom:6px}
+.fp-fd{box-sizing:border-box;background:#fff;border-radius:22px;border:1px solid #dbe5dd;padding:13px 24px 12px;margin-bottom:10px}
+.fp-lb{font-size:19px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5d7568;margin-bottom:3px}
 .fp-vl{font-size:30px;font-weight:600}
 .fp-rw{display:flex;align-items:center;font-size:26px;padding:6px 0}
 .fp-lr{box-sizing:border-box;display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid #dbe5dd;border-radius:22px;padding:22px 24px;margin-bottom:14px}
