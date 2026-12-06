@@ -123,3 +123,16 @@
     })});
   });
 })();
+
+/* front page: swipeable "how it works" steps on phones */
+(function(){
+  var sc=document.getElementById('fsc');if(!sc)return;
+  var pv=document.getElementById('fprev'),nx=document.getElementById('fnext'),dots=document.querySelectorAll('#fnav .fdot');
+  sc.style.position='relative';
+  function cur(){var mid=sc.scrollLeft+sc.clientWidth/2,b=0,bd=1e9;[].forEach.call(sc.children,function(c,k){var d=Math.abs(c.offsetLeft+c.offsetWidth/2-mid);if(d<bd){bd=d;b=k}});return b}
+  function upd(){var c=cur(),n=sc.children.length;dots.forEach(function(d,k){d.classList.toggle('on',k===c)});if(pv)pv.disabled=c===0;if(nx)nx.disabled=c===n-1}
+  function go(d){var w=sc.firstElementChild.offsetWidth+10,calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;sc.scrollBy({left:d*w,behavior:calm?'auto':'smooth'})}
+  if(pv)pv.addEventListener('click',function(){go(-1)});
+  if(nx)nx.addEventListener('click',function(){go(1)});
+  sc.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
+})();
