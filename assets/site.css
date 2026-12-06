@@ -538,7 +538,7 @@ html:not([lang=en]) .legal .en{display:none}
 .fcard{flex:0 0 84%;scroll-snap-align:center;padding:12px 12px 18px;gap:10px}.fcard:first-child{scroll-snap-align:start}.fcard:last-child{scroll-snap-align:end}
 .fcard h3{font-size:16px;white-space:normal}
 .fcard p{font-size:13.5px;line-height:1.5}
-.fcard .fp-st{height:250px}.fcard .fp-ph{transform:scale(.34)}
+.fcard .fp-st{height:340px}.fcard .fp-ph{transform:scale(.34)}
 .fnk{width:28px;height:28px;font-size:13px}
 #miten{scroll-margin-top:78px}#miten .sec-head{margin-bottom:20px}
 .fnav{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px}
