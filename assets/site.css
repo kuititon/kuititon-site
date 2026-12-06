@@ -533,13 +533,14 @@ html:not([lang=en]) .legal .en{display:none}
 .fnav{display:none}
 @media (max-width:1179px){.fsteps{grid-template-columns:repeat(2,minmax(0,1fr))}.fcard p{min-height:0}}
 @media (max-width:760px){
-.fsteps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding:0 max(20px,env(safe-area-inset-left,0px));scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fsteps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin:0 calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding:0 max(20px,env(safe-area-inset-left,0px));scroll-padding-inline:max(20px,env(safe-area-inset-left,0px));scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .fsteps::-webkit-scrollbar{display:none}
-.fcard{flex:0 0 84%;scroll-snap-align:center;padding:12px 12px 18px;gap:10px}
+.fcard{flex:0 0 84%;scroll-snap-align:center;padding:12px 12px 18px;gap:10px}.fcard:first-child{scroll-snap-align:start}.fcard:last-child{scroll-snap-align:end}
 .fcard h3{font-size:16px;white-space:normal}
 .fcard p{font-size:13.5px;line-height:1.5}
-.fcard .fp-st{height:340px}.fcard .fp-ph{transform:scale(.34)}
+.fcard .fp-st{height:250px}.fcard .fp-ph{transform:scale(.34)}
 .fnk{width:28px;height:28px;font-size:13px}
+#miten{scroll-margin-top:78px}#miten .sec-head{margin-bottom:20px}
 .fnav{display:flex;justify-content:center;align-items:center;gap:6px;margin-top:14px}
 .fnb{width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;cursor:pointer;padding:0;transition:opacity .2s}
 .fnb:first-child{margin-right:10px}.fnb:last-child{margin-left:10px}
