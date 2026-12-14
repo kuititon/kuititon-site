@@ -663,5 +663,9 @@ section.close{padding-block:0 var(--sg)}
 /* sovellus: keep left card below the "Aloita tilaus" button on desktop */
 @media (min-width:861px){.hero.sub .hero-art.app-art,.hero.sub .app-art .clip{height:464px}.app-art .fcc.fcc-l{top:404px}}
 .hero.sub.full h1,.hero.sub h1{text-wrap:balance}
-@media (max-width:699px){.hero.sub:has(.app-art) h1{font-size:1.95rem}}
+@media (max-width:699px){.hero.fh h1,.hero.sub h1{font-size:36px}.hero.sub:has(.app-art) h1{font-size:32px}}
 .fcc-due{font-style:normal;font-weight:600;color:#c0392b}
+/* keep right floating card inside the page gutter (tablet and small desktop) */
+@media (min-width:700px) and (max-width:1300px){.hero.fh .hero-art,.hero.sub .hero-art{margin-right:24px}}
+/* hero text sizes on mobile and tablet */
+@media (max-width:1024px){.hero .lead{font-size:16px}.hero .hero-note{font-size:12px}}
