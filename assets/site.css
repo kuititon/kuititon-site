@@ -572,3 +572,95 @@ section.close{padding-block:0 var(--sg)}
 
 .trustbar .trust{background:var(--band);color:var(--band-ink)}
 .trustbar .trust svg{stroke:var(--accent)}
+
+/* hero v2 (2026-12-14): new copy, two buttons, note line, phone with floating cards on all widths */
+.btn.dark{background:#0e2219;color:#fff;border-color:#0e2219}
+.hero.fh h1 .hl{color:var(--accent-text)}
+.hero-note{margin:0;font-size:.92rem;font-weight:600;color:var(--muted)}
+.hero.fh .hero-art{position:relative}
+.fcc{position:absolute;z-index:2;display:flex;align-items:center;gap:9px;box-sizing:border-box;padding:10px 12px;border-radius:14px;background:#fff;color:#0e2219;box-shadow:0 10px 28px rgba(8,30,20,.18);font-family:Inter,system-ui,sans-serif}
+.fcc b{display:block;font-size:.78rem;font-weight:800;line-height:1.25}
+.fcc span{display:block;font-size:.66rem;font-weight:500;color:#5d6b63;line-height:1.3;margin-top:2px}
+.fcc-ok{flex:none;width:26px;height:26px;border-radius:50%;background:#a6e8b4;display:flex;align-items:center;justify-content:center}
+.fcc-ok svg{width:14px;height:14px;fill:none;stroke:#0e2219;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.fcc-r{width:190px;top:-18px;right:-16px}
+.fcc-l{width:172px;left:-52px;bottom:2%}
+@media (max-width:699px){
+.hero.fh .hero-copy{align-items:center;text-align:center}
+.hero.fh .lead{margin-inline:auto}
+.hero.fh .cta-row{flex-direction:column;width:100%;max-width:320px}
+.hero.fh .cta-row .btn{width:100%;min-height:56px}
+.hero.fh .hero-art{display:flex;justify-content:center;height:380px;margin-top:6px}
+.hero.fh .fhp{width:264px;height:100%;min-height:0;align-self:stretch}
+.hero.fh .fhp .fp-ph{transform:scale(.42)}
+.fcc-r{left:calc(50% + 0px);right:auto;top:-18px}
+.fcc-l{left:calc(50% - 176px);bottom:6px}
+}
+
+/* sub-page heroes (Kulut ja budjetti, Talous ja laskutus) match the home hero */
+#ominaisuudet{scroll-margin-top:78px}
+.hero.sub .hero-art{position:relative;align-self:center;justify-content:flex-end;height:540px}
+.hero.sub .clip{height:100%;width:min(330px,100%);overflow:hidden}
+.hero.sub .clip .phone{width:100%}
+@media (min-width:700px){.hero.sub .wrap{grid-template-columns:minmax(0,1fr) auto;align-items:center}.hero.sub .hero-copy{padding-top:0}.hero.sub .clip{width:300px}}
+@media (min-width:861px){.hero.sub .hero-copy{padding-top:0}}
+@media (max-width:699px){
+.hero.sub .hero-copy{align-items:center;text-align:center}
+.hero.sub .lead{margin-inline:auto}
+.hero.sub .cta-row{flex-direction:column;width:100%;max-width:320px}
+.hero.sub .cta-row .btn{width:100%;min-height:56px}
+.hero.sub .hero-art{justify-content:center;height:430px;margin-top:6px}
+.hero.sub .clip{width:300px}
+}
+
+.fcc-ok.s svg{stroke-width:2.2}
+.fcc>div{min-width:0}
+/* sub-page phones: same size as the home hero phone (330px phone scaled to 310 / 260) */
+.hero.sub .hero-art{height:420px}
+.hero.sub .clip{width:310px;height:100%;overflow:hidden}
+.hero.sub .clip .phone{width:330px;transform:scale(.9394);transform-origin:top left}
+@media (min-width:700px) and (max-width:860px){.hero.sub .clip{width:260px}.hero.sub .clip .phone{transform:scale(.7879)}}
+@media (max-width:699px){.hero.sub .hero-art{height:380px}.hero.sub .clip{width:260px}.hero.sub .clip .phone{transform:scale(.7879)}}
+
+.fcc-l{width:auto;max-width:230px;white-space:nowrap}
+.fcc-r{white-space:nowrap}
+.hero.fh,.hero.sub{overflow-x:clip}
+
+.fcc-r.fcc-w{width:auto}
+@media (max-width:699px){.fcc-r.fcc-w{left:calc(50% - 60px)}}
+
+.fcc-r{width:auto}
+@media (max-width:699px){.fcc-r{left:calc(50% - 60px)}}
+
+/* cards sit 24px past the phone edge: right cards past the right edge, left cards past the left edge */
+.hero .fcc.fcc-r{right:-24px;left:auto}
+.hero .fcc.fcc-l{left:-24px}
+@media (max-width:699px){
+.hero.fh .fcc.fcc-r{left:auto;right:calc(50% - 156px)}
+.hero.fh .fcc.fcc-l{left:calc(50% - 156px)}
+.hero.sub .fcc.fcc-r{left:auto;right:calc(50% - 154px)}
+.hero.sub .fcc.fcc-l{left:calc(50% - 154px)}
+}
+
+.fcc-r{top:-30px}
+
+.fcc-r{top:-24px}
+
+/* sub-page phone notch matches the home phone */
+.hero.sub .screen::before{top:6px;width:80px;height:21px;margin-left:-40px;background:#05100a}
+
+.fcc-r{top:-26px}
+
+/* headline all black, more room between the trust row and the phone */
+.hero.fh h1 .hl{color:inherit}
+@media (max-width:699px){.hero.fh .hero-art,.hero.sub .hero-art{margin-top:20px}}
+
+/* sovellus page: the whole phone is shown (plan comparison), no fade or cards */
+.hero.sub.full .hero-art,.hero.sub.full .clip{height:639px}
+@media (min-width:700px) and (max-width:860px){.hero.sub.full .hero-art,.hero.sub.full .clip{height:536px}}
+@media (max-width:699px){.hero.sub.full .hero-art,.hero.sub.full .clip{height:536px}}
+.hero.sub.full .clip .phone{box-shadow:none}
+/* sovellus: keep left card below the "Aloita tilaus" button on desktop */
+@media (min-width:861px){.hero.sub .hero-art.app-art,.hero.sub .app-art .clip{height:464px}.app-art .fcc.fcc-l{top:404px}}
+.hero.sub.full h1,.hero.sub h1{text-wrap:balance}
+@media (max-width:699px){.hero.sub:has(.app-art) h1{font-size:1.95rem}}
