@@ -664,3 +664,4 @@ section.close{padding-block:0 var(--sg)}
 @media (min-width:861px){.hero.sub .hero-art.app-art,.hero.sub .app-art .clip{height:464px}.app-art .fcc.fcc-l{top:404px}}
 .hero.sub.full h1,.hero.sub h1{text-wrap:balance}
 @media (max-width:699px){.hero.sub:has(.app-art) h1{font-size:1.95rem}}
+.fcc-due{font-style:normal;font-weight:600;color:#c0392b}
