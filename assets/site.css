@@ -669,3 +669,6 @@ section.close{padding-block:0 var(--sg)}
 @media (min-width:700px) and (max-width:1300px){.hero.fh .hero-art,.hero.sub .hero-art{margin-right:24px}}
 /* hero text sizes on mobile and tablet */
 @media (max-width:1024px){.hero .lead{font-size:16px}.hero .hero-note{font-size:12px}}
+
+/* home hero phone: no clipped drop shadow (was a grey rectangle behind the phone) */
+.fhp .fp-ph{box-shadow:none}
