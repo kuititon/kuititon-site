@@ -672,3 +672,6 @@ section.close{padding-block:0 var(--sg)}
 
 /* home hero phone: no clipped drop shadow (was a grey rectangle behind the phone) */
 .fhp .fp-ph{box-shadow:none}
+
+/* sovellus: "Avaa sovellus" is plain text now, same size as the dark button */
+.btn.app-open{padding:12px 22px;gap:8px}
