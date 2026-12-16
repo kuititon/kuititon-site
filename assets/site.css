@@ -576,7 +576,7 @@ section.close{padding-block:0 var(--sg)}
 /* hero v2 (2026-12-14): new copy, two buttons, note line, phone with floating cards on all widths */
 .btn.dark{background:#0e2219;color:#fff;border-color:#0e2219}
 .hero.fh h1 .hl{color:var(--accent-text)}
-.hero-note{margin:0;font-size:.92rem;font-weight:600;color:var(--muted)}
+.hero-note{margin:0;font-size:14px;font-weight:600;color:var(--muted)}
 .hero.fh .hero-art{position:relative}
 .fcc{position:absolute;z-index:2;display:flex;align-items:center;gap:9px;box-sizing:border-box;padding:10px 12px;border-radius:14px;background:#fff;color:#0e2219;box-shadow:0 10px 28px rgba(8,30,20,.18);font-family:Inter,system-ui,sans-serif}
 .fcc b{display:block;font-size:.78rem;font-weight:800;line-height:1.25}
@@ -668,7 +668,7 @@ section.close{padding-block:0 var(--sg)}
 /* keep right floating card inside the page gutter (tablet and small desktop) */
 @media (min-width:700px) and (max-width:1300px){.hero.fh .hero-art,.hero.sub .hero-art{margin-right:24px}}
 /* hero text sizes on mobile and tablet */
-@media (max-width:1024px){.hero .lead{font-size:16px}.hero .hero-note{font-size:12px}}
+@media (max-width:1024px){.hero .lead{font-size:16px}}
 
 /* home hero phone: no clipped drop shadow (was a grey rectangle behind the phone) */
 .fhp .fp-ph{box-shadow:none}
@@ -691,3 +691,5 @@ section.close{padding-block:0 var(--sg)}
 .mode>.mfoot{align-self:end}
 }
 @media (max-width:372px){.mode>.mp-top{grid-column:1/-1;grid-row:2;justify-self:start}}
+
+.mlead{margin:-4px 0 -4px;color:var(--muted);font-size:14px;font-weight:600}
